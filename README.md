@@ -1,4 +1,4 @@
-<img width="1717" height="781" alt="image" src="https://github.com/user-attachments/assets/ac821959-78e2-4dfd-bd6c-4dc0574ccf22" /># uber-project
+< /># uber-project
 
 # Uber Booking Analysis Dashboard 🚕 
 
